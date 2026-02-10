@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <script src="jquery-3.7.1.min.js"></script>
+
+        <link rel="stylesheet" href="tetris-dodatno/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+        <script src="tetris-dodatno/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+
+        <link rel="stylesheet" href="style2.css">
+        <script src="script2.js"></script>
+        <title>Document</title>
+    </head>
+<body>
+
+<div class="sadrzaj">
+    <h1>Kontrole</h1>
+    <p>Koristite sledece dugmice da igrate igru tetris</p>
+    <div class="keys">
+        <div class="key">← Levo</div>
+        <div class="key">→ Desno</div>
+    </div>
+    <div class="keys">
+        <div class="key">↑ Rotiranje</div>
+        <div class="key">↓ Spustanje</div>
+    </div>
+    <p>Sakupi sto vise poena tako sto ces sto bolje poredjati oblike koji padaju, koriscenjem kontrola na gore opisan nacin.</p>
+    <p>Poene dobijas za svaki popunjen red na tabli, i sto ih vise sakupis igra postaje brza!</p>
+
+    <img src="tetris-dodatno/Dugacki.png" alt="0">
+    <img src="tetris-dodatno/l.png" alt="2">
+    <img src="tetris-dodatno/Obrnuto_l.png" alt="5">
+    <img src="tetris-dodatno/kocka.png" alt="1">
+    <br>
+    <img src="tetris-dodatno/Obrnuto_z.png" alt="6">
+    <img src="tetris-dodatno/t.png" alt="3">
+    <img src="tetris-dodatno/z.png" alt="4">
+
+    <p>Klikom na slike iznad izaberite oblike koje zelite da se pojavljuju u sledecoj igri.</p>
+
+    <p>Izaberite tezinu igre, od nje vam zavrsi pocetna brzina oblika.</p>
+    <div class="radio-group">
+        <input type="radio" id="lako" name="decision" value="lako" >
+        <label for="lako">Lako</label>
+      
+        <input type="radio" id="srednje" name="decision" value="srednje">
+        <label for="srednje">Srednje</label>
+      
+        <input type="radio" id="tesko" name="decision" value="tesko">
+        <label for="tesko">Tesko</label>
+    </div>
+
+    <a href="tetris-igra.html" class="button" id = "Igra" onclick="Zapocni()">Zapcni Igru</a>
+    <a href="tetris-rezultati.html" class="button" id = "Rez"> Rezultati</a>
+</div>
+
+</body>
+</html>
